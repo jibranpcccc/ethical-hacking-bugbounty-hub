@@ -1,5 +1,23 @@
 [
   {
+    "id": "bug-bounty-ethical-hacking-hunters-hub-discord-10",
+    "title": "Security Central Discord",
+    "platform": "Discord",
+    "category": "Security",
+    "memberCount": "45,000+ members",
+    "description": "Real-time security operations center chats, zero-day threat tracking, and blue team collaboration.",
+    "joinUrl": "https://discord.gg/security",
+    "tags": [
+      "security",
+      "zeroday",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-29"
+  },
+  {
     "id": "bug-bounty-ethical-hacking-hunters-hub-discord-9",
     "title": "TryHackMe Training Guild Discord",
     "platform": "Discord",
@@ -15,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-26"
   },
   {
@@ -567,23 +585,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "bug-bounty-ethical-hacking-hunters-hub-discord-10",
-    "title": "Security Central Discord",
-    "platform": "Discord",
-    "category": "Security",
-    "memberCount": "45,000+ members",
-    "description": "Real-time security operations center chats, zero-day threat tracking, and blue team collaboration.",
-    "joinUrl": "https://discord.gg/security",
-    "tags": [
-      "security",
-      "zeroday",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "bug-bounty-ethical-hacking-hunters-hub-discord-11",
