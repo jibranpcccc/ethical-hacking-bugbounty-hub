@@ -1,5 +1,23 @@
 [
   {
+    "id": "bug-bounty-ethical-hacking-hunters-hub-github-14",
+    "title": "OWASP Web Application Security Discussions",
+    "platform": "GitHub",
+    "category": "OWASP",
+    "memberCount": "100,000+ members",
+    "description": "Official OWASP Cheat Sheet repository discussions on API security, authentication bypasses, and CSRF defense.",
+    "joinUrl": "https://github.com/OWASP/CheatSheetSeries/discussions",
+    "tags": [
+      "owasp",
+      "apisecurity",
+      "github"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-07"
+  },
+  {
     "id": "bug-bounty-ethical-hacking-hunters-hub-forum-13",
     "title": "0x00sec Security Researchers Forum",
     "platform": "Forum",
@@ -15,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-06"
   },
   {
@@ -642,23 +660,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "bug-bounty-ethical-hacking-hunters-hub-github-14",
-    "title": "OWASP Web Application Security Discussions",
-    "platform": "GitHub",
-    "category": "OWASP",
-    "memberCount": "100,000+ members",
-    "description": "Official OWASP Cheat Sheet repository discussions on API security, authentication bypasses, and CSRF defense.",
-    "joinUrl": "https://github.com/OWASP/CheatSheetSeries/discussions",
-    "tags": [
-      "owasp",
-      "apisecurity",
-      "github"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "bug-bounty-ethical-hacking-hunters-hub-telegram-15",
