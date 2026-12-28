@@ -1,5 +1,23 @@
 [
   {
+    "id": "bug-bounty-ethical-hacking-hunters-hub-discord-23",
+    "title": "Python Developers Official Discord",
+    "platform": "Discord",
+    "category": "Python Discord",
+    "memberCount": "430,000+ members",
+    "description": "Support with Python networking libraries, cryptography modules, and async socket communication.",
+    "joinUrl": "https://discord.gg/python",
+    "tags": [
+      "python",
+      "networking",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-28"
+  },
+  {
     "id": "bug-bounty-ethical-hacking-hunters-hub-telegram-22",
     "title": "Python Security Scripts Channel",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-26"
   },
   {
@@ -811,23 +829,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "bug-bounty-ethical-hacking-hunters-hub-discord-23",
-    "title": "Python Developers Official Discord",
-    "platform": "Discord",
-    "category": "Python Discord",
-    "memberCount": "430,000+ members",
-    "description": "Support with Python networking libraries, cryptography modules, and async socket communication.",
-    "joinUrl": "https://discord.gg/python",
-    "tags": [
-      "python",
-      "networking",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "bug-bounty-ethical-hacking-hunters-hub-discord-24",
