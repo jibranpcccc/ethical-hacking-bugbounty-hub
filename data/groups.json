@@ -1,5 +1,23 @@
 [
   {
+    "id": "bug-bounty-ethical-hacking-hunters-hub-discord-24",
+    "title": "The Programmer's Hangout Discord",
+    "platform": "Discord",
+    "category": "Software",
+    "memberCount": "220,000+ members",
+    "description": "Software architecture discussion covering cryptography standards, secure memory handling, and APIs.",
+    "joinUrl": "https://discord.gg/programming",
+    "tags": [
+      "programming",
+      "cryptography",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-29"
+  },
+  {
     "id": "bug-bounty-ethical-hacking-hunters-hub-discord-23",
     "title": "Python Developers Official Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-28"
   },
   {
@@ -829,23 +847,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "bug-bounty-ethical-hacking-hunters-hub-discord-24",
-    "title": "The Programmer's Hangout Discord",
-    "platform": "Discord",
-    "category": "Software",
-    "memberCount": "220,000+ members",
-    "description": "Software architecture discussion covering cryptography standards, secure memory handling, and APIs.",
-    "joinUrl": "https://discord.gg/programming",
-    "tags": [
-      "programming",
-      "cryptography",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "bug-bounty-ethical-hacking-hunters-hub-reddit-25",
