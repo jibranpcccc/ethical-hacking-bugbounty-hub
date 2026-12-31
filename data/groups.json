@@ -1,5 +1,23 @@
 [
   {
+    "id": "bug-bounty-ethical-hacking-hunters-hub-reddit-25",
+    "title": "r/programming Secure Coding Standards",
+    "platform": "Reddit",
+    "category": "Programming",
+    "memberCount": "5,800,000+ members",
+    "description": "Industry discussions on software supply chain security, dependency auditing, and safe development.",
+    "joinUrl": "https://www.reddit.com/r/programming/",
+    "tags": [
+      "programming",
+      "secure-coding",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "id": "bug-bounty-ethical-hacking-hunters-hub-discord-24",
     "title": "The Programmer's Hangout Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -847,23 +865,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "bug-bounty-ethical-hacking-hunters-hub-reddit-25",
-    "title": "r/programming Secure Coding Standards",
-    "platform": "Reddit",
-    "category": "Programming",
-    "memberCount": "5,800,000+ members",
-    "description": "Industry discussions on software supply chain security, dependency auditing, and safe development.",
-    "joinUrl": "https://www.reddit.com/r/programming/",
-    "tags": [
-      "programming",
-      "secure-coding",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "bug-bounty-ethical-hacking-hunters-hub-discord-26",
