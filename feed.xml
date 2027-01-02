@@ -4,10 +4,17 @@
     <title>Bug Bounty &amp; Ethical Hacking Hunters Hub</title>
     <link>https://jibranpcccc.github.io/ethical-hacking-bugbounty-hub/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 06:53:02 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:53:02 GMT</lastBuildDate>
     <atom:link href="https://jibranpcccc.github.io/ethical-hacking-bugbounty-hub/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                                                        <item>
+      <title>📅 Today's Fresh Pick: Devcord Secure Engineering Discord (Discord)</title>
+      <link>https://discord.gg/devcord</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/ethical-hacking-bugbounty-hub/#bug-bounty-ethical-hacking-hunters-hub-discord-26-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:53:02 GMT</pubDate>
+      <description>Newly verified community added to Bug Bounty &amp; Ethical Hacking Hunters Hub: Integrating SAST and DAST scanners into CI/CD pipelines, container auditing, and secrets management.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/programming Secure Coding Standards (Reddit)</title>
       <link>https://www.reddit.com/r/programming/</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/ethical-hacking-bugbounty-hub/#bug-bounty-ethical-hacking-hunters-hub-reddit-25-2026-12-31</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://jibranpcccc.github.io/ethical-hacking-bugbounty-hub/#bug-bounty-ethical-hacking-hunters-hub-reddit-2-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 06:05:40 GMT</pubDate>
       <description>Newly verified community added to Bug Bounty &amp; Ethical Hacking Hunters Hub: White-hat security professionals sharing ethical hacking tools, labs, Wireshark traces, and certifications.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/bugbounty Vulnerability Research &amp; PoCs (Reddit)</title>
-      <link>https://www.reddit.com/r/bugbounty/</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/ethical-hacking-bugbounty-hub/#bug-bounty-ethical-hacking-hunters-hub-reddit-1-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 07:24:19 GMT</pubDate>
-      <description>Newly verified community added to Bug Bounty &amp; Ethical Hacking Hunters Hub: Active community for web security researchers, IDOR discoveries, SSRF exploits, and bug bounty methodologies.</description>
     </item>
   </channel>
 </rss>
